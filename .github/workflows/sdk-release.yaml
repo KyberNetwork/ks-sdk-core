@@ -62,8 +62,10 @@ jobs:
       - name: Build
         run: yarn build
 
+      # Verbose output includes npm's OIDC token exchange, which names the reason when npm
+      # rejects the trusted publisher and falls back to the placeholder token.
       - name: Publish package to npm
-        run: npm publish --access public ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+        run: npm publish --access public --loglevel verbose ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
 
       # npm takes a few minutes to make a new version installable, so this waits
       # for the version to appear on the registry before writing the summary.
