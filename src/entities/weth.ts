@@ -135,4 +135,11 @@ export const WETH = {
     'WHYPE',
     'Wrapped HYPE',
   ),
+  [ChainId.FRAXTAL]: new Token(
+    ChainId.FRAXTAL,
+    '0xFc00000000000000000000000000000000000002',
+    18,
+    'WFRAX',
+    'Wrapped Frax',
+  ),
 }
