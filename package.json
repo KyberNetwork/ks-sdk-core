@@ -8,7 +8,10 @@
   "files": [
     "dist"
   ],
-  "repository": "git@github.com:KyberNetwork/dmm-sdk-core.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KyberNetwork/ks-sdk-core.git"
+  },
   "keywords": [
     "kyberswap",
     "ethereum"
