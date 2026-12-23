@@ -28,4 +28,5 @@ export enum ChainId {
   ABSTRACT = 2741,
   ELYSIUM = 99901,
   FRAXTAL = 252,
+  INK = 57073,
 }
