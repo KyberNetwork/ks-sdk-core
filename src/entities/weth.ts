@@ -142,4 +142,11 @@ export const WETH = {
     'WFRAX',
     'Wrapped Frax',
   ),
+  [ChainId.INK]: new Token(
+    ChainId.INK,
+    '0x4200000000000000000000000000000000000006',
+    18,
+    'WETH',
+    'Wrapped Ether',
+  ),
 }
